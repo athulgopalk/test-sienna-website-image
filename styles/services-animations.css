@@ -1,0 +1,37 @@
+/* ═══════════════════════════════════════════════════════════════
+   SERVICES PAGE ANIMATIONS
+   GPU-optimized keyframes for services page components
+═══════════════════════════════════════════════════════════════ */
+
+/* Category tab active state transition */
+@keyframes categorySlide {
+  0% {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Service card border shimmer on hover */
+@keyframes serviceCardShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Reduced motion: disable services page animations */
+@media (prefers-reduced-motion: reduce) {
+  .service-card {
+    transition: none !important;
+  }
+
+  .service-card:hover {
+    transform: none !important;
+  }
+}

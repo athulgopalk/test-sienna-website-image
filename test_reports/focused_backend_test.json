@@ -1,0 +1,69 @@
+{
+  "summary": {
+    "total_tests": 8,
+    "passed": 8,
+    "failed": 0,
+    "success_rate": "100.0%"
+  },
+  "express_backend": {
+    "health": {
+      "status": "PASS",
+      "response": {
+        "status": "ok",
+        "message": "Sienna Leily Backend API is running"
+      }
+    },
+    "auth": {
+      "status": "PASS",
+      "token_present": true,
+      "user_present": true,
+      "token": "eyJhbGciOiJIUzI1NiIs..."
+    },
+    "dashboard": {
+      "status": "PASS",
+      "stats": {
+        "totalBlogs": 1,
+        "totalGallery": 7,
+        "totalVisitors": 19,
+        "uniqueVisitors": 2
+      }
+    },
+    "gallery": {
+      "status": "PASS",
+      "images_count": 7,
+      "pagination_present": true,
+      "total_images": 7
+    },
+    "chat": {
+      "status": "PASS",
+      "message_length": 1911,
+      "triggerWhatsApp": false
+    }
+  },
+  "python_chatbot": {
+    "health": {
+      "status": "PASS",
+      "service": "Sienna Leily Chatbot API"
+    },
+    "ai_chat": {
+      "status": "PASS",
+      "message_length": 1866,
+      "ai_response_preview": "At Sienna Leily Salon, we provide a luxurious array of home beauty services tailored to pamper and r..."
+    }
+  },
+  "nextjs_proxies": {
+    "api_root": {
+      "status": "PASS",
+      "response": {
+        "status": "ok",
+        "message": "Sienna Leily Chat API",
+        "version": "1.0.0"
+      }
+    },
+    "chat_proxy": {
+      "status": "PASS",
+      "message_length": 1780,
+      "proxy_working": true
+    }
+  }
+}

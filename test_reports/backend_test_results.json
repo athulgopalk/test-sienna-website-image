@@ -1,0 +1,280 @@
+{
+  "summary": {
+    "total_tests": 13,
+    "passed": 8,
+    "failed": 5,
+    "success_rate": "61.5%"
+  },
+  "results": [
+    {
+      "test": "Express Backend Health Check",
+      "status": "PASS",
+      "timestamp": "2026-03-05T04:29:32.272585",
+      "response_data": {
+        "status": "ok",
+        "message": "Sienna Leily Backend API is running"
+      },
+      "error": null
+    },
+    {
+      "test": "Express Backend Authentication",
+      "status": "FAIL",
+      "timestamp": "2026-03-05T04:29:32.391626",
+      "response_data": {
+        "_id": "69a8680e2636bddd31bd2c3d",
+        "email": "admin@siennaleily.com",
+        "name": "Admin",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YTg2ODBlMjYzNmJkZGQzMWJkMmMzZCIsImlhdCI6MTc3MjY4NDk3MiwiZXhwIjoxNzczMjg5NzcyfQ.azR51FAwNa-CDzZ2EmHSSjK2JjnPLFfo9AdOnNKAEUc"
+      },
+      "error": "Missing token or user"
+    },
+    {
+      "test": "Express Backend Dashboard",
+      "status": "SKIP",
+      "timestamp": "2026-03-05T04:29:32.391759",
+      "response_data": null,
+      "error": "No auth token available"
+    },
+    {
+      "test": "Express Backend Gallery",
+      "status": "FAIL",
+      "timestamp": "2026-03-05T04:29:32.398135",
+      "response_data": {
+        "data": [
+          {
+            "_id": "69a870590aeb7e9ada39b117",
+            "imageUrl": "/uploads/gallery/gallery-0742856c-8a20-4ad1-8df0-a4a34044a1c3.png",
+            "altText": "Facial image",
+            "category": {
+              "_id": "69a8680e2636bddd31bd2c42",
+              "name": "Facial",
+              "slug": "facial",
+              "type": "gallery",
+              "createdAt": "2026-03-04T17:12:46.167Z",
+              "__v": 0
+            },
+            "createdAt": "2026-03-04T17:48:09.510Z",
+            "__v": 0
+          },
+          {
+            "_id": "69a8680e2636bddd31bd2c54",
+            "imageUrl": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80",
+            "altText": "Luxury facial treatment",
+            "category": {
+              "_id": "69a8680e2636bddd31bd2c42",
+              "name": "Facial",
+              "slug": "facial",
+              "type": "gallery",
+              "createdAt": "2026-03-04T17:12:46.167Z",
+              "__v": 0
+            },
+            "createdAt": "2026-03-04T17:12:46.185Z",
+            "__v": 0
+          },
+          {
+            "_id": "69a8680e2636bddd31bd2c55",
+            "imageUrl": "https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=600&q=80",
+            "altText": "Professional nail art",
+            "category": {
+              "_id": "69a8680e2636bddd31bd2c45",
+              "name": "Nails",
+              "slug": "nails",
+              "type": "gallery",
+              "createdAt": "2026-03-04T17:12:46.170Z",
+              "__v": 0
+            },
+            "createdAt": "2026-03-04T17:12:46.185Z",
+            "__v": 0
+          },
+          {
+            "_id": "69a8680e2636bddd31bd2c56",
+            "imageUrl": "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&q=80",
+            "altText": "Luxury hair salon",
+            "category": {
+              "_id": "69a8680e2636bddd31bd2c48",
+              "name": "Hair",
+              "slug": "hair",
+              "type": "gallery",
+              "createdAt": "2026-03-04T17:12:46.173Z",
+              "__v": 0
+            },
+            "createdAt": "2026-03-04T17:12:46.185Z",
+            "__v": 0
+          },
+          {
+            "_id": "69a8680e2636bddd31bd2c57",
+            "imageUrl": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80",
+            "altText": "Facial skincare treatment",
+            "category": {
+              "_id": "69a8680e2636bddd31bd2c42",
+              "name": "Facial",
+              "slug": "facial",
+              "type": "gallery",
+              "createdAt": "2026-03-04T17:12:46.167Z",
+              "__v": 0
+            },
+            "createdAt": "2026-03-04T17:12:46.185Z",
+            "__v": 0
+          },
+          {
+            "_id": "69a8680e2636bddd31bd2c58",
+            "imageUrl": "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80",
+            "altText": "Gel manicure",
+            "category": {
+              "_id": "69a8680e2636bddd31bd2c45",
+              "name": "Nails",
+              "slug": "nails",
+              "type": "gallery",
+              "createdAt": "2026-03-04T17:12:46.170Z",
+              "__v": 0
+            },
+            "createdAt": "2026-03-04T17:12:46.185Z",
+            "__v": 0
+          },
+          {
+            "_id": "69a8680e2636bddd31bd2c59",
+            "imageUrl": "https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&q=80",
+            "altText": "Professional hair styling",
+            "category": {
+              "_id": "69a8680e2636bddd31bd2c48",
+              "name": "Hair",
+              "slug": "hair",
+              "type": "gallery",
+              "createdAt": "2026-03-04T17:12:46.173Z",
+              "__v": 0
+            },
+            "createdAt": "2026-03-04T17:12:46.185Z",
+            "__v": 0
+          }
+        ],
+        "page": 1,
+        "limit": 12,
+        "total": 7,
+        "totalPages": 1
+      },
+      "error": "Invalid gallery response format"
+    },
+    {
+      "test": "Express Backend Blogs",
+      "status": "FAIL",
+      "timestamp": "2026-03-05T04:29:32.402439",
+      "response_data": {
+        "data": [
+          {
+            "_id": "69a86818577e8b21fcb1e040",
+            "title": "Top 5 Luxury Home Spa Trends Transforming Dubai in 2026",
+            "metaTitle": "Top 5 Luxury Home Spa Trends in Dubai 2026 | Sienna Leily",
+            "metaDescription": "Discover the latest luxury home spa trends in Dubai for 2026. From AI-powered treatments to sustainable beauty, learn what's shaping the future of home beauty services.",
+            "keywords": "luxury spa Dubai, home spa trends 2026, beauty services UAE, home beauty treatments",
+            "category": "Trends",
+            "authorName": "Sienna Leily Team",
+            "authorDesignation": "Beauty Experts",
+            "thumbnail": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=80",
+            "content": "<h2>The Evolution of Home Beauty Services in Dubai</h2>\n<p>As we step into 2026, the luxury home spa industry in Dubai continues to evolve at an unprecedented pace. At Sienna Leily, we're at the forefront of these exciting changes, bringing the finest spa experiences directly to your doorstep.</p>\n\n<h3>1. AI-Powered Skin Analysis</h3>\n<p>Gone are the days of one-size-fits-all treatments. Our therapists now use advanced AI technology to analyze your skin's unique needs, creating personalized treatment plans that deliver remarkable results.</p>\n\n<h3>2. Sustainable Luxury</h3>\n<p>Eco-conscious beauty is no longer a trend \u2013 it's a standard. We've partnered with premium sustainable brands to offer treatments that are as kind to the environment as they are to your skin.</p>\n\n<h3>3. Wellness Integration</h3>\n<p>Our treatments now combine traditional spa services with holistic wellness practices. From aromatherapy-infused massages to mindfulness sessions, we address both physical and mental well-being.</p>\n\n<h3>4. Premium Home Equipment</h3>\n<p>We bring salon-grade equipment to your home, including LED therapy devices, microcurrent tools, and professional-grade steamers, ensuring you receive the same quality as top spas.</p>\n\n<h3>5. Personalized Aromatherapy</h3>\n<p>Custom-blended essential oils tailored to your mood and needs make each treatment uniquely yours. Our aromatherapists create signature scents that enhance the overall experience.</p>\n\n<h2>Experience the Future of Beauty</h2>\n<p>Ready to experience these transformative trends? Book your luxury home spa session with Sienna Leily and discover why we're Dubai's premier choice for home beauty services.</p>",
+            "slug": "top-5-luxury-home-spa-trends-transforming-dubai-in-2026",
+            "readTime": 2,
+            "views": 15,
+            "publishedDate": "2026-03-04T17:12:56.841Z",
+            "createdAt": "2026-03-04T17:12:56.843Z",
+            "__v": 0
+          }
+        ],
+        "page": 1,
+        "limit": 10,
+        "total": 1,
+        "totalPages": 1
+      },
+      "error": "Invalid blogs response format"
+    },
+    {
+      "test": "Express Backend Analytics",
+      "status": "PASS",
+      "timestamp": "2026-03-05T04:29:32.406652",
+      "response_data": {
+        "success": true,
+        "visitCount": 18,
+        "type": "returning",
+        "country": "Unknown"
+      },
+      "error": null
+    },
+    {
+      "test": "Express Backend Chat API",
+      "status": "PASS",
+      "timestamp": "2026-03-05T04:29:37.243510",
+      "response_data": {
+        "message_length": 1845,
+        "message_preview": "We offer a wide range of luxurious beauty services delivered right to your doorstep, including:\n\n###...",
+        "triggerWhatsApp": false
+      },
+      "error": null
+    },
+    {
+      "test": "Python Chatbot Health Check",
+      "status": "PASS",
+      "timestamp": "2026-03-05T04:29:37.245174",
+      "response_data": {
+        "status": "ok",
+        "service": "Sienna Leily Chatbot API"
+      },
+      "error": null
+    },
+    {
+      "test": "Python Chatbot AI Chat",
+      "status": "PASS",
+      "timestamp": "2026-03-05T04:29:42.067003",
+      "response_data": {
+        "message_length": 1815,
+        "message_preview": "Welcome to Sienna Leily Salon, where luxury beauty comes home to you! \ud83c\udf1f Here is a delightful selection of our services:\n\n### Massage Therapy:\n- **Swed...",
+        "triggerWhatsApp": false
+      },
+      "error": null
+    },
+    {
+      "test": "Next.js API Root",
+      "status": "PASS",
+      "timestamp": "2026-03-05T04:29:42.290499",
+      "response_data": {
+        "status": "ok",
+        "message": "Sienna Leily Chat API",
+        "version": "1.0.0"
+      },
+      "error": null
+    },
+    {
+      "test": "Next.js Chat Proxy",
+      "status": "PASS",
+      "timestamp": "2026-03-05T04:29:45.389526",
+      "response_data": {
+        "message_length": 1035,
+        "message_preview": "Welcome to Sienna Leily Salon! \ud83c\udf1f We offer a range of luxury beauty services brought directly to your...",
+        "proxy_success": true
+      },
+      "error": null
+    },
+    {
+      "test": "Backend Gallery Proxy Endpoint",
+      "status": "FAIL",
+      "timestamp": "2026-03-05T04:29:45.801292",
+      "response_data": {
+        "status_code": 401,
+        "endpoint_accessible": true
+      },
+      "error": null
+    },
+    {
+      "test": "Full Chat Flow Test",
+      "status": "PASS",
+      "timestamp": "2026-03-05T04:30:00.291186",
+      "response_data": {
+        "python_ai_success": true,
+        "express_backend_success": true,
+        "nextjs_proxy_success": true,
+        "python_response_length": 1761,
+        "express_response_length": 976,
+        "nextjs_response_length": 1678
+      },
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+/* ═══════════════════════════════════════════════════════════════
+   ABOUT PAGE ANIMATIONS
+   GPU-optimized keyframes for about page components
+═══════════════════════════════════════════════════════════════ */
+
+/* Floating badge animation */
+@keyframes aboutFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+/* Stats counter reveal */
+@keyframes counterReveal {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 20px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* Team card image hover zoom */
+@keyframes teamImageZoom {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.1);
+  }
+}
+
+/* Reduced motion: disable about page animations */
+@media (prefers-reduced-motion: reduce) {
+  .about-float {
+    animation: none !important;
+  }
+}

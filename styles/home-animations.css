@@ -1,0 +1,65 @@
+/* ═══════════════════════════════════════════════════════════════
+   HOME PAGE ANIMATIONS
+   GPU-optimized keyframes for homepage components
+═══════════════════════════════════════════════════════════════ */
+
+/* Hero - Subtle floating background orbs */
+@keyframes subtleFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(10px, -10px, 0) scale(1.05);
+  }
+}
+
+/* Hero - Shimmer overlay effect */
+@keyframes heroShimmer {
+  0%, 100% {
+    transform: translate3d(-100%, 0, 0);
+  }
+  50% {
+    transform: translate3d(100%, 0, 0);
+  }
+}
+
+/* Service card image zoom on hover - handled via Tailwind transitions */
+
+/* CTA Section - Gradient background animation */
+@keyframes ctaGradientPulse {
+  0% {
+    background-position: 0% 0%;
+  }
+  100% {
+    background-position: 100% 100%;
+  }
+}
+
+/* Scroll indicator bounce */
+@keyframes scrollBounce {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+  50% {
+    transform: translate3d(0, 16px, 0);
+    opacity: 0.4;
+  }
+}
+
+/* Reduced motion: disable all homepage animations */
+@media (prefers-reduced-motion: reduce) {
+  .animate-float,
+  .animate-float-slow,
+  .animate-pulse-glow,
+  .animate-pulse-green,
+  .animate-bounce-subtle {
+    animation: none !important;
+  }
+
+  /* Disable Framer Motion transitions via CSS override */
+  [data-framer-component] * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
